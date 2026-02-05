@@ -1,0 +1,51 @@
+/* src/components/common/SearchBar.module.css */
+
+.searchBar {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #1a5f7a;
+}
+
+.input::placeholder {
+  color: #999;
+}
+
+.button {
+  padding: 0.75rem 1.5rem;
+  background-color: #1a5f7a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #154d63;
+}
+
+@media (max-width: 480px) {
+  .searchBar {
+    flex-direction: column;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

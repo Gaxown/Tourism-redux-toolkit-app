@@ -1,0 +1,32 @@
+/* src/components/public/AddressBlock.module.css */
+
+.address {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+.street {
+  font-weight: 500;
+  color: #333;
+}
+
+.city {
+  margin-top: 0.25rem;
+}
+
+.mapLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: #1a5f7a;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.mapLink:hover {
+  color: #154d63;
+  text-decoration: underline;
+}

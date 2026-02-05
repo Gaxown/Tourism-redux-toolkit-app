@@ -1,0 +1,39 @@
+/* src/components/public/PricingBlock.module.css */
+
+.pricing {
+  font-size: 0.9rem;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  color: #666;
+}
+
+.price {
+  font-weight: 600;
+  color: #333;
+}
+
+.free {
+  color: #28a745;
+}
+
+.notes {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.5;
+}

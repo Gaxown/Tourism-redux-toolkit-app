@@ -1,0 +1,74 @@
+/* src/components/admin/StatCard.module.css */
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.icon.primary {
+  background-color: #e3f2fd;
+}
+
+.icon.success {
+  background-color: #e8f5e9;
+}
+
+.icon.warning {
+  background-color: #fff3e0;
+}
+
+.icon.danger {
+  background-color: #ffebee;
+}
+
+.icon.info {
+  background-color: #f3e5f5;
+}
+
+.content {
+  flex: 1;
+}
+
+.label {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+
+.value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.trend {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.trend.up {
+  color: #28a745;
+}
+
+.trend.down {
+  color: #dc3545;
+}

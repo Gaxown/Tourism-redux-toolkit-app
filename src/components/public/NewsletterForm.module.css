@@ -1,0 +1,83 @@
+/* src/components/public/NewsletterForm.module.css */
+
+.form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.form.home {
+  max-width: 400px;
+}
+
+.form.footer {
+  flex-direction: column;
+}
+
+.input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form.footer .input {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: white;
+}
+
+.form.footer .input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.input:focus {
+  outline: none;
+  border-color: #1a5f7a;
+}
+
+.form.footer .input:focus {
+  border-color: white;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.button {
+  padding: 0.75rem 1.5rem;
+  background-color: #1a5f7a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.button:hover {
+  background-color: #154d63;
+}
+
+.form.footer .button {
+  background-color: white;
+  color: #1a5f7a;
+}
+
+.form.footer .button:hover {
+  background-color: #f0f0f0;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.form.footer .error {
+  color: #ff8a8a;
+}
+
+@media (max-width: 480px) {
+  .form.home {
+    flex-direction: column;
+  }
+}

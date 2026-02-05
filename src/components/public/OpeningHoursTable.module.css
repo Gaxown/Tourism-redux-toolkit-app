@@ -1,0 +1,43 @@
+/* src/components/public/OpeningHoursTable.module.css */
+
+.table {
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.day {
+  font-weight: 500;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.hours {
+  color: #666;
+}
+
+.closed {
+  color: #dc3545;
+  font-style: italic;
+}
+
+.today {
+  background-color: #f8f9fa;
+  margin: 0 -0.5rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.today .day {
+  color: #1a5f7a;
+}
